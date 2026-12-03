@@ -12,7 +12,7 @@
 10220334	55	100		70	100		50	100		15			20			20		
 90220219	5	0		0	0		0	0		40			30			28		
 90210224	80	95	Literatür kısmı biraz daha uzun olabilirdi	80	0	Yanlış rapor	100	0	Yanlış rapor	40			50			25		
-90220223	90	0		50	0		35	0		35			45			55		
+90210256	90	0		50	0		35	0		35			45			55		
 90230212	90	100		100	100		95	100		95			100			70		
 90230226	60	100		80	100		65	100		50			90			25		
 90230233	80	95	Literatür kısmı biraz daha uzun olabilirdi	100	95		35	100		45			50			18		
@@ -30,10 +30,10 @@
 90230241	55	100		40			35			50			35			10		
 90230256	75	100		100	95	referans yok	85	95	referans yok	70			70			35		
 90240208	80	100		65	100		50	100		60	100		45			45		
-90240706	90	100		100			35			25			Gelmedi					
+90220232	90	100		100			35			25			Gelmedi					
 90240752	75	100		50	100	Teşekkürler	90	95	referans yok	60	100	Çok güzel bir rapor teşekkür ederim	55			28		
 90220223	100	80		50	100		55	100		100	100	Tebrikler, sadece kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli.	95	90		65	100	Genel mekanizma gösterimleriniz arkadaşlarınıza göre iyi (bazı ufak hatalar yok değil) ancak konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
-90220232	90	100		95	100		80	85		85	85	kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli. Sürekli eks. düzenekleri eksik.	85	90	TLC ile reak takibi nasıl yapılır, eksik	65	100	Raporunuz temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. Birincisi ve en önceliklisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90240706	90	100		95	100		80	85		85	85	kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli. Sürekli eks. düzenekleri eksik.	85	90	TLC ile reak takibi nasıl yapılır, eksik	65	100	Raporunuz temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. Birincisi ve en önceliklisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
 90230218	70	100		50	100		80	95		95	95	Kurutucu kısmı eksik	50	100	Kolom kromatografisi ile reaksiyon takibi yapılmaz, malzemelerin birbirinden ayrılması (saflaştırma) amacı için kullanılır.	79	100	Raporunuz diğer arkladaşlarınıza kıyasla temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. İlk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
 90230227	80	100		70	100		85	85		75	95	Kurutucu kısmı eksik	65	100		35	100	"Raporunuz temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. Birincisi ve en önceliklisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
 "
