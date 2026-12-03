@@ -1,56 +1,59 @@
-Öğrenci Numarası	Quiz 1 Notu	Rapor 1 Notu	Hafta 1 Açıklama	Quiz 2 Notu	Rapor 2 Notu	Hafta 2 Açıklama	Quiz 3 Notu	Rapor 3 Notu	Hafta 3 Açıklama	Quiz 4 Notu	Rapor 4 Notu	Hafta 4 Açıklama	Quiz 5 Notu
-90200217	75	90.0		80	100.0		60	90.0		50	100		70
-90220216	80	90.0		100	100.0		85	90.0		65	95		60
-90230206	65	80.0		40	100.0		0	100.0		20	90		63
-90230221	60	100.0		100	100.0		35	100.0		70	100		55
-90230231	90	100.0		75	100.0		60	100.0		80	100		45
-90230237	60	100.0		100	100.0		100	100.0		95	100		95
-90230255	75	100.0		100	100.0		100			90	95		60
-90240051	65	80.0		90	100.0		50	80.0		60	90		40
-90230211	100	90.0		80	85.0		45	80.0		85	100		70
-90240732	90	100.0		95	100.0		75	100.0		90	100		75
-10220334	55	100.0		70	100.0		50	100.0		15			20
-90220219	5	0.0		0	0.0		0	0.0		40			30
-90210224	80	95.0	Literatür kısmı biraz daha uzun olabilirdi	80	0.0	Yanlış rapor	100	0.0	Yanlış rapor	40			50
-90220223	90	0.0		50	0.0		35	0.0		35			45
-90230212	90	100.0		100	100.0		95	100.0		95			100
-90230226	60	100.0		80	100.0		65	100.0		50			90
-90230233	80	95.0	Literatür kısmı biraz daha uzun olabilirdi	100	95.0		35	100.0		45			50
-90230243	90	100.0		100	100.0		100	100.0		80			100
-90230721	90	90.0		100	90.0		100	90.0		95			75
-90240222	90	100.0		80	90.0		35	85.0		65			50
-90240714	90	75.0		10	0.0		60	0.0		15			45
-90250704	90	100.0		50	100.0	Teşekkürler	65	100.0	Teşekkürler	80	100		70
-10200335	60	100.0		70	100.0	Teşekkürler	85	100.0	Teşekkürler	50	100		95
-90210214	5	85.0	Süblimleşme deneyi eksik	60	90.0	Düzeneklerin şekilleri yok	35	90.0	Düzeneklerin şekilleri yok	40	85	Düzenek yok	40
-90220218	85	90.0	Gözlem ve yorum eksik	30	100.0	Teşekkürler	35	100.0		Raporlu	Raporulu		60
-90240260	85	100.0		40	100.0		5	85.0	Sonuç yok	40			15
-90230222	75	100.0		20	100.0	Teşekkürler	50	100.0	Teşekkürler	45	100	Çok güzel bir rapor teşekkür ederim	75
-90230232	75	100.0		100	100.0	Teşekkürler	55	100.0	Teşekkürler	75	95	referans yok	65
-90230241	55	100.0		40			35			50			35
-90230256	75	100.0		100	95.0	referans yok	85	95.0	referans yok	70			70
-90240208	80	100.0		65	100.0		50	100.0		60	100		45
-90240706	90	100.0		100			35			25			Gelmedi
-90240752	75	100.0		50	100.0	Teşekkürler	90	95.0	referans yok	60	100	Çok güzel bir rapor teşekkür ederim	55
-90220223	100	80.0		50	100.0		55	100.0		100	100	Tebrikler, sadece kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli.	95
-90220232	90	100.0		95	100.0		80	85.0		85	85	kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli. Sürekli eks. düzenekleri eksik.	85
-90230218	70	100.0		50	100.0		80	95.0		95	95	Kurutucu kısmı eksik	50
-90230227	80	100.0		70	100.0		85	85.0		75	95	Kurutucu kısmı eksik	65
-90230234	95	100.0		100	100.0	Labda üzerinde çok durmadığımız kısımlar föyden uzunca anlatılmış, raporda o kısımları uzun uzun yazmanıza gerek yok, güzel hazırlanmış bir rapor, tebrikler.	85	100.0		95	95	Kurutucu kısmı eksik	100
-90230244	95	80.0		60	85.0		50	85.0		25	80	Sürekli ekstraksiyon düzenekleri eksik, kurutucu kısmı eksik, emülsiyon eksik	10
-90230803	70	100.0		90	100.0	Tebrikler	55	100.0	Tebrikler	75	95	Kimyasal ekstraksiyon için diğer akım şeması da eklenmeliydi	60
-90240242	90	80.0		50	85.0		50	90.0		65	90	Kimyasal ekstraksiyon için diğer akım şeması da eklenmeliydi. Ayrıca emülsiyon ve kurutucu kısmı çok yüzeysel	65
-90240724	70	100.0		100	100.0	Rapor içeriği çok iyi hazırlanmış, tebrikler.	50	100.0	Rapor içeriği çok iyi hazırlanmış, tebrikler.	65	100	Çok iyi hazırlanmış bir rapor, tebrikler	65
-90250705	100	95.0		70	100.0		50	95.0		40	70	Çok yüzeysel bir rapor olmuş, biraz daha detaylı hazırlanmalıydı. Düzenekler eksik.	35
-90260704	60	90.0	Rapor el ile yazılmalı, ilk rapor olduğu için puan kırmadım ancak gelecek raporlar el yazısı ile hazırlanmalıdır.	95	90.0	Rapor el yazısı ile hazırlanmalı, 10 puan buradan kırdım ancak gelecek raporlarda daha fazla puan kırmak durumdayım. Onun dışında güzel hazırlanmış bir rapor, tebrikler.	100	85.0		80	90	Kimyasal ekstraksiyon için diğer akım şeması da eklenmeliydi	50
-50240006	85	80.0		85	90.0		50	80.0		20	0		40
-90220203	90			100			20			60			80
-90220267	75			100			50			75			50
-90230219	60			100			85			40			10
-90230230	60			65			50			35			20
-90230235	G			65			50			50			65
-90230247	55			65			50			40			28
-90230911	90			100			100			90			85
-90240258	40			75			25			60			50
-90240729	80			50			50			60			55
-503251801	80			95			70			40			30
+Öğrenci Numarası	Quiz 1 Notu	Rapor 1 Notu	Hafta 1 Açıklama	Quiz 2 Notu	Rapor 2 Notu	Hafta 2 Açıklama	Quiz 3 Notu	Rapor 3 Notu	Hafta 3 Açıklama	Quiz 4 Notu	Rapor 4 Notu	Hafta 4 Açıklama	Quiz 5 Notu	Rapor 5 Notu	Hafta 5 Açıklama	Quiz 6 Notu	Rapor 6 Notu	Hafta 6 Açıklama
+90200217	75	90		80	100		60	90		50	100		70	100		15		
+90220216	80	90		100	100		85	90		65	95		60	40		39		
+90230206	65	80		40	100		0	100		20	90		63	80		64		
+90230221	60	100		100	100		35	100		70	100		55	100		53		
+90230231	90	100		75	100		60	100		80	100		45	100		65		
+90230237	60	100		100	100		100	100		95	100		95	100		53		
+90230255	75	100		100	100		100	0		90	95		60	0		57		
+90240051	65	80		90	100		50	80		60	90		40	95		50		
+90230211	100	90		80	85		45	80		85	100		70	90		45		
+90240732	90	100		95	100		75	100		90	100		75	100		40		
+10220334	55	100		70	100		50	100		15			20			20		
+90220219	5	0		0	0		0	0		40			30			28		
+90210224	80	95	Literatür kısmı biraz daha uzun olabilirdi	80	0	Yanlış rapor	100	0	Yanlış rapor	40			50			25		
+90220223	90	0		50	0		35	0		35			45			55		
+90230212	90	100		100	100		95	100		95			100			70		
+90230226	60	100		80	100		65	100		50			90			25		
+90230233	80	95	Literatür kısmı biraz daha uzun olabilirdi	100	95		35	100		45			50			18		
+90230243	90	100		100	100		100	100		80			100			80		
+90230721	90	90		100	90		100	90		95			75			68		
+90240222	90	100		80	90		35	85		65			50			23		
+90240714	90	75		10	0		60	0		15			45			35		
+90250704	90	100		50	100	Teşekkürler	65	100	Teşekkürler	80	100		70			32		
+10200335	60	100		70	100	Teşekkürler	85	100	Teşekkürler	50	100		95			10		
+90210214	5	85	Süblimleşme deneyi eksik	60	90	Düzeneklerin şekilleri yok	35	90	Düzeneklerin şekilleri yok	40	85	Düzenek yok	40			5		
+90220218	85	90	Gözlem ve yorum eksik	30	100	Teşekkürler	35	100		Raporlu	Raporulu		60			13		
+90240260	85	100		40	100		5	85	Sonuç yok	40			15			64		
+90230222	75	100		20	100	Teşekkürler	50	100	Teşekkürler	45	100	Çok güzel bir rapor teşekkür ederim	75			35		
+90230232	75	100		100	100	Teşekkürler	55	100	Teşekkürler	75	95	referans yok	65			65		
+90230241	55	100		40			35			50			35			10		
+90230256	75	100		100	95	referans yok	85	95	referans yok	70			70			35		
+90240208	80	100		65	100		50	100		60	100		45			45		
+90240706	90	100		100			35			25			Gelmedi					
+90240752	75	100		50	100	Teşekkürler	90	95	referans yok	60	100	Çok güzel bir rapor teşekkür ederim	55			28		
+90220223	100	80		50	100		55	100		100	100	Tebrikler, sadece kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli.	95	90		65	100	Genel mekanizma gösterimleriniz arkadaşlarınıza göre iyi (bazı ufak hatalar yok değil) ancak konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90220232	90	100		95	100		80	85		85	85	kimyasal eks. kısmında akım şemasında eklemelerin hepsi çözelti halinde yapılıyor, dikkat edilmeli. Sürekli eks. düzenekleri eksik.	85	90	TLC ile reak takibi nasıl yapılır, eksik	65	100	Raporunuz temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. Birincisi ve en önceliklisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90230218	70	100		50	100		80	95		95	95	Kurutucu kısmı eksik	50	100	Kolom kromatografisi ile reaksiyon takibi yapılmaz, malzemelerin birbirinden ayrılması (saflaştırma) amacı için kullanılır.	79	100	Raporunuz diğer arkladaşlarınıza kıyasla temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. İlk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90230227	80	100		70	100		85	85		75	95	Kurutucu kısmı eksik	65	100		35	100	"Raporunuz temiz ve güzel, teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. Birincisi ve en önceliklisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+"
+90230234	95	100		100	100	Labda üzerinde çok durmadığımız kısımlar föyden uzunca anlatılmış, raporda o kısımları uzun uzun yazmanıza gerek yok, güzel hazırlanmış bir rapor, tebrikler.	85	100		95	95	Kurutucu kısmı eksik	100	100	Reak takibi yaparken de Rf değerinin belirlenebilmesi için solvent sınırı işartelenmeli ve ayrıca, A ve B reaktan mı ürün mü belirtilmelidir.	42	100	Raporunuz çok temiz ve güzel teşekkür ederim. Ancak bazı noktalara değinmem gerekiyor. Birincisi ve en önceliklisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90230244	95	80		60	85		50	85		25	80	Sürekli ekstraksiyon düzenekleri eksik, kurutucu kısmı eksik, emülsiyon eksik	10	85	Reak takibinin nasıl yapılacak önemli!	35	100	Genel olarak raporunuz arkadaşlarınıza göre daha iyi, teşekkürler. Ancak dikkan etmeniz gereken birkaç nokta var. Bunlardan birincisi ve en önemlisi konuştuğumuz mekanizma bu değildi. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Son olarak kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90230803	70	100		90	100	Tebrikler	55	100	Tebrikler	75	95	Kimyasal ekstraksiyon için diğer akım şeması da eklenmeliydi	60	95		52	100	"Mekanizma oklarınız genel olarak lalettayin çizilmiş gibi gözüküyor. Hatalar ve eksiklikler mevcut. Daha netleştirilmeli başlangıç ve gittiği nokta. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Ayrıca kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+"
+90240242	90	80		50	85		50	90		65	90	Kimyasal ekstraksiyon için diğer akım şeması da eklenmeliydi. Ayrıca emülsiyon ve kurutucu kısmı çok yüzeysel	65	0		15	100	Mekanizma oklarınız genel olarak lalettayin çizilmiş gibi gözüküyor ve konuştuğumuz mekanizma bu değildi. Daha netleştirilmeli başlangıç ve gittiği nokta. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Ayrıca kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90240724	70	100		100	100	Rapor içeriği çok iyi hazırlanmış, tebrikler.	50	100	Rapor içeriği çok iyi hazırlanmış, tebrikler.	65	100	Çok iyi hazırlanmış bir rapor, tebrikler	65	100		R	R	
+90250705	100	95		70	100		50	95		40	70	Çok yüzeysel bir rapor olmuş, biraz daha detaylı hazırlanmalıydı. Düzenekler eksik.	35	0		25	100	Mekanizma oklarınız genel olarak lalettayin çizilmiş gibi gözüküyor. Daha netleştirilmeli başlangıç ve gittiği nokta. Ayrıca ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Ayrıca kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+90260704	60	90	Rapor el ile yazılmalı, ilk rapor olduğu için puan kırmadım ancak gelecek raporlar el yazısı ile hazırlanmalıdır.	95	90	Rapor el yazısı ile hazırlanmalı, 10 puan buradan kırdım ancak gelecek raporlarda daha fazla puan kırmak durumdayım. Onun dışında güzel hazırlanmış bir rapor, tebrikler.	100	85		80	90	Kimyasal ekstraksiyon için diğer akım şeması da eklenmeliydi	50	100		40	100	Teşekkürler güzel bir rapor. Ancak ilk hafta olduğundan puan kırmadım fakat Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Ayrıca kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)
+50240006	85	80		85	90		50	80		20	0		40	85		35	100	"Raporunuzda mekanizma gösterirken ""-"" yükü OH'ta gösteririken H'ın üzerine yazmayınız. O yük oksijenin üzerindedir. Referans eklememişsiniz. İlk hafta olduğundan puan kırmadım ancak Scopus, WOS, Google Scholar gibi kaynaklardan bulduğunuz bilimsel araştırma makalelerinden (kitap, deney föyü, internet sitesi değil) yaptığınız deneyler ile ilgili yorumlarınızı referanslamanızı istiyoruz. Ayrıca kullandığınız kimyasalların erime, kaynama noktası, varsa tehlikesi ve sağlığa zararından da kısaca bahsediriniz (SDS)"
+90220203	90	100		100	0		20	0		60	100		80	70		53		
+90220267	75	100		100	90		50	100		75	70		50	70		20		
+90230219	60	95		100	70		85	80		40	60		10	80		50		
+90230230	60	90		65	85		50	70		35	0		20	20		16		
+90230235	G	0		65	100		50	100		50	100		65	80		30		
+90230247	55	95		65	100		50	100		40	85		28	100		50		
+90230911	90	100		100	100		100	100		90	70		85	100		70		
+90240258	40	100		75	90		25	100		60	0		50	0		1		
+90240729	80	100		50	100		50	100		60	80		55	100		23		
+503251801	80	100		95	100		70	100		40	100		30	100		40		
+ORTALAMALAR	75,3	89,9		74,3	87,4		59,1	83,6		60,1	84,9		57,5	77,2		39,8	100,0	
